@@ -1,0 +1,6 @@
+letter RSFJP [2.743, 3.373, 3.054]
+letter DP-FJP [3.322, 2.938, 3.091]
+letter DBSCAN [3.239, 3.228, 2.544]
+letter FN-DBSCAN [2.57, 2.694, 2.653]
+letter HDBSCAN [5.1, 4.411, 5.342]
+letter SingleLink [2.319, 3.117, 2.544]

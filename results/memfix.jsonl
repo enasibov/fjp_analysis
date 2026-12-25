@@ -1,0 +1,369 @@
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 50, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0018960209999931976}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 100, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.51171875, "time": 0.019271574999947916}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 150, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.87890625, "time": 0.09406257399950846}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 200, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.4140625, "time": 0.1812843489997249}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 250, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.90234375, "time": 0.5766291760000968}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 300, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 2.7109375, "time": 0.9307714009992196}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 400, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 4.73046875, "time": 3.530712336000761}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 500, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 7.65625, "time": 9.983433471000353}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 100, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.34375, "time": 0.0018652680000741384}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 200, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.80078125, "time": 0.008671466000123473}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 400, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 2.48828125, "time": 0.08819472300001507}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 600, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 5.453125, "time": 0.6640499950008234}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 800, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 9.81640625, "time": 2.134082371999284}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 15.3125, "time": 3.0852175790005276}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 600, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 11.00390625, "time": 32.08542387500074}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 1500, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 34.3203125, "time": 10.719468401000086}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 500, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 3.8359375, "time": 0.012427905999174982}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 15.30078125, "time": 0.08834962099990662}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 2000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 61.015625, "time": 0.4403774269994756}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 4000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 244.2265625, "time": 2.4174800849996245}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 6000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 549.55078125, "time": 6.957476274000328}
+{"file": "scaling_n.jsonl", "algo": "MFJP", "data": {"kind": "synthetic", "n": 2000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 61.08984375, "time": 30.740511897999568}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 8000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 976.91015625, "time": 12.709542373000659}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1526.296875, "time": 22.909171182000136}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 12000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 2197.72265625, "time": 33.76488709200021}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 500, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.84375, "time": 0.0026437030001034145}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 7.4375, "time": 0.012506498000220745}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 2000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 30.4609375, "time": 0.053053753999847686}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 4000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 122.0703125, "time": 0.33587465600066935}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 6000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 274.7265625, "time": 0.508970902999863}
+{"file": "scaling_n.jsonl", "algo": "FJP", "data": {"kind": "synthetic", "n": 800, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 19.57421875, "time": 108.98826812099924}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 8000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 488.5078125, "time": 1.26640639299967}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 763.0625, "time": 1.7216593469993313}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 12000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1098.86328125, "time": 3.1462928210003156}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0060186829996382585}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 2000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.20703125, "time": 0.015600256999277917}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 5000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.421875, "time": 0.08740663099979429}
+{"file": "scaling_n.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 15000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1716.98828125, "time": 4.949002072999974}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.7265625, "time": 0.38619334799932403}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.2578125, "time": 1.6627908969994678}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 50000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 2.86328125, "time": 11.568132471999888}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.19140625, "time": 0.003937649999897985}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 2000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.19140625, "time": 0.014875842999572342}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 5000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.3828125, "time": 0.09315218899973843}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.65234375, "time": 0.38059228699967207}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.109375, "time": 1.6275089829996432}
+{"file": "scaling_n.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 15000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 3433.71484375, "time": 58.7779152359999}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 50000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 2.48046875, "time": 10.605280624000443}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.8125, "time": 0.004001229000095918}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 7.10546875, "time": 0.038138473999424605}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 100000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 64.14453125, "time": 0.6279845020007997}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 200000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 127.9296875, "time": 1.456014874000175}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 500000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 319.46875, "time": 5.289913851000165}
+{"file": "scaling_n.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 100000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 5.5078125, "time": 48.19863490199987}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 1000000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 717.28515625, "time": 16.0829916470002}
+{"file": "scaling_n.jsonl", "algo": "SingleLink", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.22265625, "time": 0.01089246700030344}
+{"file": "scaling_n.jsonl", "algo": "SingleLink", "data": {"kind": "synthetic", "n": 2000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.328125, "time": 0.014607922999857692}
+{"file": "scaling_n.jsonl", "algo": "SingleLink", "data": {"kind": "synthetic", "n": 5000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.6484375, "time": 0.09945411499938928}
+{"file": "scaling_n.jsonl", "algo": "SingleLink", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.22265625, "time": 0.34658229799970286}
+{"file": "scaling_n.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 100000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 4.6484375, "time": 45.64996172100018}
+{"file": "scaling_n.jsonl", "algo": "SingleLink", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 2.38671875, "time": 1.6635898409995207}
+{"file": "scaling_n.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.3046875, "time": 0.0034902300003523123}
+{"file": "scaling_n.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 12.02734375, "time": 0.05780390800009627}
+{"file": "scaling_n.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 100000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1000.12890625, "time": 2.1677164940001603}
+{"file": "scaling_n.jsonl", "algo": "SingleLink", "data": {"kind": "synthetic", "n": 50000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 5.6875, "time": 9.621377366999695}
+{"file": "scaling_n.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.4453125, "time": 0.007799723000061931}
+{"file": "scaling_n.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 32.37109375, "time": 0.2865501589994892}
+{"file": "scaling_n.jsonl", "algo": "DT-FJP", "data": {"kind": "synthetic", "n": 2000000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1433.21875, "time": 35.50731284199992}
+{"file": "scaling_n.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 200000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 4043.76171875, "time": 7.741377120999459}
+{"file": "scaling_n.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 1000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 0.65625, "time": 0.009076168999854417}
+{"file": "scaling_n.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "synthetic", "n": 50000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 801.69140625, "time": 7.094160677999753}
+{"file": "scaling_n.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 10000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 5.60546875, "time": 0.35358229400026175}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 381.62890625, "time": 4.176370862999647}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 4, "seed": 0}, "status": "ok", "mem_mb": 381.5703125, "time": 3.4397878979998495}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 8, "seed": 0}, "status": "ok", "mem_mb": 381.62890625, "time": 2.3132359589999396}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 16, "seed": 0}, "status": "ok", "mem_mb": 381.6328125, "time": 3.456667041000401}
+{"file": "scaling_n.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "synthetic", "n": 100000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 3100.22265625, "time": 25.057820809000077}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 32, "seed": 0}, "status": "ok", "mem_mb": 381.62890625, "time": 2.706553236000218}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 64, "seed": 0}, "status": "ok", "mem_mb": 381.6171875, "time": 2.6520974610002668}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 190.84375, "time": 0.3853541319995202}
+{"file": "scaling_d.jsonl", "algo": "OFJP", "data": {"kind": "synthetic", "n": 5000, "d": 128, "seed": 0}, "status": "ok", "mem_mb": 381.58203125, "time": 4.315290923000248}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 4, "seed": 0}, "status": "ok", "mem_mb": 190.859375, "time": 0.4598513090004417}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 8, "seed": 0}, "status": "ok", "mem_mb": 190.77734375, "time": 0.46084623400020064}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 16, "seed": 0}, "status": "ok", "mem_mb": 190.75390625, "time": 0.6017435060002754}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 32, "seed": 0}, "status": "ok", "mem_mb": 190.79296875, "time": 0.6937984989999677}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 64, "seed": 0}, "status": "ok", "mem_mb": 190.7734375, "time": 0.9825983919999999}
+{"file": "scaling_d.jsonl", "algo": "aScan", "data": {"kind": "synthetic", "n": 5000, "d": 128, "seed": 0}, "status": "ok", "mem_mb": 190.703125, "time": 1.4041015470002094}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.26171875, "time": 1.6298396900001535}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 4, "seed": 0}, "status": "ok", "mem_mb": 1.26171875, "time": 1.9080177350006124}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 8, "seed": 0}, "status": "ok", "mem_mb": 1.26171875, "time": 2.3873374929999045}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 16, "seed": 0}, "status": "ok", "mem_mb": 1.26171875, "time": 2.646221728000455}
+{"file": "scaling_n.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 100000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 52.58984375, "time": 40.379870119999396}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 32, "seed": 0}, "status": "ok", "mem_mb": 1.26171875, "time": 4.689486678999856}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 1.10546875, "time": 1.677871204999974}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 4, "seed": 0}, "status": "ok", "mem_mb": 1.10546875, "time": 1.9886069690001023}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 64, "seed": 0}, "status": "ok", "mem_mb": 1.2578125, "time": 11.41137077500025}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 8, "seed": 0}, "status": "ok", "mem_mb": 1.10546875, "time": 1.8165334550003536}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 16, "seed": 0}, "status": "ok", "mem_mb": 1.10546875, "time": 2.8286279309995734}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 32, "seed": 0}, "status": "ok", "mem_mb": 1.10546875, "time": 4.625401407999561}
+{"file": "scaling_d.jsonl", "algo": "RSFJP", "data": {"kind": "synthetic", "n": 20000, "d": 128, "seed": 0}, "status": "ok", "mem_mb": 1.26171875, "time": 20.411703187000057}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 41.65625, "time": 0.1554985230004604}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 4, "seed": 0}, "status": "ok", "mem_mb": 5.359375, "time": 0.1302971790000811}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 8, "seed": 0}, "status": "ok", "mem_mb": 4.1484375, "time": 0.5229879769995023}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 64, "seed": 0}, "status": "ok", "mem_mb": 1.109375, "time": 11.415975801000059}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 16, "seed": 0}, "status": "ok", "mem_mb": 3.71484375, "time": 0.6987854970002445}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 32, "seed": 0}, "status": "ok", "mem_mb": 4.05859375, "time": 2.0385985729999447}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 64, "seed": 0}, "status": "ok", "mem_mb": 4.453125, "time": 5.183468510999774}
+{"file": "scaling_d.jsonl", "algo": "DP-FJP", "data": {"kind": "synthetic", "n": 20000, "d": 128, "seed": 0}, "status": "ok", "mem_mb": 1.10546875, "time": 19.24096485100017}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 2, "seed": 0}, "status": "ok", "mem_mb": 10.7421875, "time": 1.5422956100001102}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 4, "seed": 0}, "status": "ok", "mem_mb": 10.72265625, "time": 1.5363607099998262}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 8, "seed": 0}, "status": "ok", "mem_mb": 10.796875, "time": 2.116636417999871}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 16, "seed": 0}, "status": "ok", "mem_mb": 10.74609375, "time": 4.106949576999796}
+{"file": "scaling_d.jsonl", "algo": "DBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 128, "seed": 0}, "status": "ok", "mem_mb": 5.46875, "time": 14.011883737000062}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 32, "seed": 0}, "status": "ok", "mem_mb": 10.95703125, "time": 6.877046843000244}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 9.43359375, "time": 1.407008852999752}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 9.484375, "time": 0.014747122000699164}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 4.6796875, "time": 0.005263284000648127}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0018941499993161415}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0018677540001590387}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.68359375, "time": 0.0032435170005555847}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.3046875, "time": 0.0031609600000592764}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.34765625, "time": 0.005455346999951871}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.54296875, "time": 0.005315391999829444}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 64, "seed": 0}, "status": "ok", "mem_mb": 11.2734375, "time": 16.238094727000316}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "aggregation.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.004136636999646726}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 2.34375, "time": 0.10631416900014301}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 2.3515625, "time": 0.0057429280004726024}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 1.17578125, "time": 0.0013567830001193215}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 4.77734375, "time": 4.148711198000456}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0006144210001366446}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0005719139999200706}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.47265625, "time": 0.0022188150005604257}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.21484375, "time": 0.00212571699921682}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.2421875, "time": 0.002919599000051676}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.3046875, "time": 0.0035735030005525914}
+{"file": "scaling_d.jsonl", "algo": "HDBSCAN", "data": {"kind": "synthetic", "n": 20000, "d": 128, "seed": 0}, "status": "ok", "mem_mb": 11.59375, "time": 25.609321996999824}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "compound.arff"}, "status": "ok", "mem_mb": 0.15625, "time": 0.0018892940006480785}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 2.06640625, "time": 0.07613464200039743}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 2.06640625, "time": 0.005561488000239478}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 1.109375, "time": 0.0011462840002423036}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.000576008000280126}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 4.27734375, "time": 2.986686311000085}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0004812420002053841}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.43359375, "time": 0.0019466189996819594}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.2421875, "time": 0.00331846700009919}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.265625, "time": 0.0022378470002877293}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.15234375, "time": 0.0013464039993777988}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "jain.arff"}, "status": "ok", "mem_mb": 0.3125, "time": 0.003279307000411791}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 1.70703125, "time": 0.3703541260001657}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 1.06640625, "time": 0.0013276649997351342}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 1.0703125, "time": 0.014868604999719537}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.6328125, "time": 0.0004951500004608533}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00032018199999583885}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0003581139999369043}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.3359375, "time": 0.0016685070004314184}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.1875, "time": 0.0021461160004037083}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.1953125, "time": 0.001967250000234344}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.23046875, "time": 0.0023102020004444057}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "flame.arff"}, "status": "ok", "mem_mb": 0.14453125, "time": 0.0015614009998898837}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 15.2890625, "time": 0.020265778999601025}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0028065919996151933}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 7.58203125, "time": 0.009367219000523619}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0024306469995281077}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.8046875, "time": 0.004344262999438797}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 15.14453125, "time": 4.245077859000048}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.37109375, "time": 0.003884482000103162}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.40625, "time": 0.007027618999927654}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.5625, "time": 0.00554715100042813}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "spiral.arff"}, "status": "ok", "mem_mb": 0.22265625, "time": 0.0034390870005154284}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 5.38671875, "time": 0.012551456999972288}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 5.421875, "time": 0.5379474680003113}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 2.80078125, "time": 0.003234599000279559}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0012960099993506446}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0011019220000889618}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.5625, "time": 0.002526846999899135}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.26171875, "time": 0.002902208999330469}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.30078125, "time": 0.004865829000664235}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.39453125, "time": 0.004751067000142939}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 0.1796875, "time": 0.002225526000074751}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 73.28125, "time": 0.08580297199932829}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 146.7265625, "time": 0.32383484599995427}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 0.28515625, "time": 0.024471665999953984}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 0.265625, "time": 0.024533570000130567}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 2.15625, "time": 0.01065524000023288}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 0.78515625, "time": 0.008374056999855384}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 1.90625, "time": 0.02326089799953479}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 1.5703125, "time": 0.03143413799989503}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "D31.arff"}, "status": "ok", "mem_mb": 0.4375, "time": 0.022120823000477685}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 1.56640625, "time": 0.029666513999472954}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 2.6953125, "time": 0.8998228930004188}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 1.5625, "time": 0.0015472360000785557}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.87890625, "time": 0.0006344579996948596}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0004234890002408065}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00032493700018676464}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.4140625, "time": 0.0022095370004535653}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.19921875, "time": 0.0018825139995897189}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.20703125, "time": 0.002429474000564369}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.3515625, "time": 0.0029993130001457757}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "pathbased.arff"}, "status": "ok", "mem_mb": 0.14453125, "time": 0.0012919069995405152}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 11.70703125, "time": 0.0362088780002523}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 11.61328125, "time": 2.428482666000491}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 5.73828125, "time": 0.009989853999286424}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.004704855999989377}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0037620140001308755}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.73828125, "time": 0.003803378999691631}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.48046875, "time": 0.004025351000564115}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.8515625, "time": 0.010117142000126478}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.51953125, "time": 0.007283922000169696}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "2d-4c-no9.arff"}, "status": "ok", "mem_mb": 0.203125, "time": 0.0035353149996808497}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 136.4453125, "time": 0.7112724629996592}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 68.20703125, "time": 0.11445181999988563}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 0.2578125, "time": 0.0329141720003463}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 0.26171875, "time": 0.04366842400031601}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 2.0859375, "time": 0.01604668900017714}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 7.17578125, "time": 0.016962396999588236}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 14.38671875, "time": 0.1254093429997738}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "R15.arff"}, "status": "ok", "mem_mb": 10.86328125, "time": 35.96041843199964}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 2.6484375, "time": 0.028881595000711968}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "2d-10c.arff"}, "status": "ok", "mem_mb": 0.4296875, "time": 0.03687293199982378}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 15.25390625, "time": 0.04484578900064662}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 7.5859375, "time": 0.009882368999569735}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.004924625000057858}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0030134129992802627}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 0.796875, "time": 0.004420498000399675}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 15.30859375, "time": 3.9295264190004673}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 1.61328125, "time": 0.008385336000173993}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 2.171875, "time": 0.018083988999933354}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 0.58203125, "time": 0.011431454999183188}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "smile1.arff"}, "status": "ok", "mem_mb": 0.22265625, "time": 0.004064732000188087}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 1.671875, "time": 0.0016557200005991035}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 1.6796875, "time": 0.043291605000376876}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 2.8984375, "time": 1.4156612830001905}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.93359375, "time": 0.0006712429994877311}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0006095099997764919}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0004874240003118757}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.41015625, "time": 0.0016153960004885448}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.2109375, "time": 0.0023119379993659095}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.21875, "time": 0.004043832999741426}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.26953125, "time": 0.002883309000026202}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "3-spiral.arff"}, "status": "ok", "mem_mb": 0.1484375, "time": 0.0012288050002098316}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 488.49609375, "time": 0.7527177640004084}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 0.62109375, "time": 0.2795554019994597}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 976.90625, "time": 2.967493899999681}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 0.55859375, "time": 0.23515416700047354}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 5.80859375, "time": 0.03736072699939541}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 2.6796875, "time": 0.025076781999814557}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 4.453125, "time": 0.05683496900019236}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 4.53125, "time": 0.21773892199962575}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "cluto-t4-8k.arff"}, "status": "ok", "mem_mb": 1.109375, "time": 0.23094970300007844}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 488.38671875, "time": 0.8119685009996829}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 0.62109375, "time": 0.2426736859997618}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 0.55859375, "time": 0.23485012400033156}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 976.8125, "time": 2.9125339229995006}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 5.85546875, "time": 0.047868175999610685}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 2.48828125, "time": 0.023731548999421648}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 4.0625, "time": 0.054771154999798455}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 9.7578125, "time": 0.22474798900020687}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "cluto-t5-8k.arff"}, "status": "ok", "mem_mb": 1.1171875, "time": 0.21067674000005354}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 763.203125, "time": 0.9878286360008133}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 0.7265625, "time": 0.37874191799983237}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 7.09375, "time": 0.038040473999899405}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 0.6484375, "time": 0.3666676559996631}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 1526.25, "time": 4.536903000000166}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 3.75, "time": 0.032890677000068536}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 6.5703125, "time": 0.08218815800046286}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 5.6171875, "time": 0.38028391399984685}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "cluto-t7-10k.arff"}, "status": "ok", "mem_mb": 1.375, "time": 0.4146612099993945}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 0.62109375, "time": 0.29476792300010857}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 488.4453125, "time": 1.6665031279999312}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 0.55859375, "time": 0.23099901400019007}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 976.90625, "time": 3.9664883300001748}
+{"file": "sets.jsonl", "algo": "DT-FJP", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 5.8046875, "time": 0.030844367999634414}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 2.69140625, "time": 0.038461106999420736}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 3.71484375, "time": 0.07152173400027095}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 6.80078125, "time": 0.2359156760003316}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "cluto-t8-8k.arff"}, "status": "ok", "mem_mb": 1.125, "time": 0.26966344300035416}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.87890625, "time": 0.09228486499978317}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.53515625, "time": 0.0057211260000258335}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.48828125, "time": 0.0008397010005865013}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.36328125, "time": 0.00026056699971377384}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0002075160000458709}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00032489499972143676}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.16796875, "time": 0.0014776690004509874}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.171875, "time": 0.0031154410007729894}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.18359375, "time": 0.00230681400080357}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_iris.arff"}, "status": "ok", "mem_mb": 0.14453125, "time": 0.0008668950003993814}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 1.16015625, "time": 0.18729596800039872}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.67578125, "time": 0.009434319999854779}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.671875, "time": 0.0010450610006955685}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.43359375, "time": 0.0008152629998221528}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00037459800023498246}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00036777199966309126}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.18359375, "time": 0.002218429000095057}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.17578125, "time": 0.0038478209999084356}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.1953125, "time": 0.0031992370004445547}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_wine.arff"}, "status": "ok", "mem_mb": 0.14453125, "time": 0.0011508799998409813}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 1.58984375, "time": 0.29510942199976853}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.890625, "time": 0.012885926999842923}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.88671875, "time": 0.002940160999969521}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.54296875, "time": 0.0006047750002835528}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0003668310000648489}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00034034399959637085}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.3046875, "time": 0.002269223000439524}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.203125, "time": 0.0026242359999741893}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.22265625, "time": 0.0029285130003700033}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_glass.arff"}, "status": "ok", "mem_mb": 0.14453125, "time": 0.0012045149996993132}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 1.703125, "time": 0.007875424999838287}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 1.7109375, "time": 0.042606469999554974}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 3.39453125, "time": 1.5365781840000636}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 1.05078125, "time": 0.0013979250006741495}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0010550839997449657}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0006011120003677206}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 0.21484375, "time": 0.0028382310001688893}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 0.25390625, "time": 0.003617934999965655}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 0.296875, "time": 0.0038077529998190585}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_ecoli.arff"}, "status": "ok", "mem_mb": 0.15234375, "time": 0.0013888710000173887}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.50390625, "time": 0.016553053999814438}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.34765625, "time": 0.0016130650001286995}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.26953125, "time": 0.00032279199967888417}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.26953125, "time": 0.00022575499951926759}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00015218299995467532}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.00013378800031205174}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.171875, "time": 0.0022159860000101617}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.171875, "time": 0.001195521999761695}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.16796875, "time": 0.001992356000300788}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_zoo.arff"}, "status": "ok", "mem_mb": 0.1484375, "time": 0.000816320000012638}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 4.86328125, "time": 0.6899011409996092}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 4.90234375, "time": 0.029509596999560017}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 2.34375, "time": 0.005301236999912362}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.005277074999867182}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.0032099350000862614}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 0.3828125, "time": 0.014528537999467517}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 0.734375, "time": 0.014334684000459674}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 0.375, "time": 0.010914703999333142}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 0.16796875, "time": 0.003856539000480552}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 33.5546875, "time": 0.563712308000504}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 16.69921875, "time": 0.033925028999874485}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.008458463000351912}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.007948491000206559}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 0.4765625, "time": 0.016498082999532926}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 2.2265625, "time": 0.036398367999936454}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 0.80078125, "time": 0.021739535000051546}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 33.61328125, "time": 12.764607998000429}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_yeast.arff"}, "status": "ok", "mem_mb": 0.27734375, "time": 0.00859419600055844}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 14.8671875, "time": 0.028087077000236604}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 7.40625, "time": 0.012790255999789224}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.004614524000317033}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 14.99609375, "time": 3.9798911170000792}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 0.19140625, "time": 0.004198807999273413}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 0.41796875, "time": 0.012404842999785615}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 0.41015625, "time": 0.011629110000285436}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 0.6015625, "time": 0.014282078000178444}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_vowel.arff"}, "status": "ok", "mem_mb": 0.22265625, "time": 0.00498950600012904}
+{"file": "sets.jsonl", "algo": "OFJP", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 81.45703125, "time": 0.4714752209993094}
+{"file": "sets.jsonl", "algo": "FJP", "data": {"kind": "file", "file": "uci_wdbc.arff"}, "status": "ok", "mem_mb": 9.80859375, "time": 32.26567992499986}
+{"file": "sets.jsonl", "algo": "aScan", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 40.69921875, "time": 0.0987876849994791}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 0.2265625, "time": 0.03254409700002725}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 0.24609375, "time": 0.044201730999702704}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 0.93359375, "time": 0.09150788599981752}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 1.171875, "time": 0.11248780599999009}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 0.37890625, "time": 0.02783002199976181}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 1.3984375, "time": 0.06471339300060208}
+{"file": "sets.jsonl", "algo": "RSFJP", "data": {"kind": "file", "file": "uci_letter.arff"}, "status": "ok", "mem_mb": 1.26171875, "time": 3.095567434000259}
+{"file": "sets.jsonl", "algo": "DP-FJP", "data": {"kind": "file", "file": "uci_letter.arff"}, "status": "ok", "mem_mb": 1.10546875, "time": 3.087587765000535}
+{"file": "sets.jsonl", "algo": "DBSCAN", "data": {"kind": "file", "file": "uci_letter.arff"}, "status": "ok", "mem_mb": 10.40234375, "time": 2.9382506879992434}
+{"file": "sets.jsonl", "algo": "FN-DBSCAN", "data": {"kind": "file", "file": "uci_letter.arff"}, "status": "ok", "mem_mb": 10.8828125, "time": 2.9940799430005427}
+{"file": "sets.jsonl", "algo": "SingleLink", "data": {"kind": "file", "file": "uci_letter.arff"}, "status": "ok", "mem_mb": 2.671875, "time": 3.193080820999967}
+{"file": "sets.jsonl", "algo": "HDBSCAN", "data": {"kind": "file", "file": "uci_letter.arff"}, "status": "ok", "mem_mb": 10.890625, "time": 4.8676358729999265}
+{"file": "sets.jsonl", "algo": "MFJP", "data": {"kind": "file", "file": "uci_segment.arff"}, "status": "ok", "mem_mb": 81.39453125, "time": 49.69886614900042}

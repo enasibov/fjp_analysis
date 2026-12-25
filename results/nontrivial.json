@@ -1,0 +1,210 @@
+[
+ {
+  "dataset": "aggregation",
+  "same": true,
+  "k_triv": 4,
+  "k_nontriv": 4,
+  "ari_nontriv": 0.7338255908338442,
+  "nmi_nontriv": 0.8358524361747061
+ },
+ {
+  "dataset": "compound",
+  "same": true,
+  "k_triv": 3,
+  "k_nontriv": 3,
+  "ari_nontriv": 0.740208347351395,
+  "nmi_nontriv": 0.806069222511028
+ },
+ {
+  "dataset": "jain",
+  "same": true,
+  "k_triv": 4,
+  "k_nontriv": 4,
+  "ari_nontriv": 0.9758050137292894,
+  "nmi_nontriv": 0.9281321384044479
+ },
+ {
+  "dataset": "flame",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.012750430131139363,
+  "nmi_nontriv": 0.024231427069919723
+ },
+ {
+  "dataset": "spiral",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 1.0,
+  "nmi_nontriv": 1.0
+ },
+ {
+  "dataset": "R15",
+  "same": true,
+  "k_triv": 8,
+  "k_nontriv": 8,
+  "ari_nontriv": 0.2636754763368162,
+  "nmi_nontriv": 0.7425078304557063
+ },
+ {
+  "dataset": "D31",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.004386985277011532,
+  "nmi_nontriv": 0.07969028013126465
+ },
+ {
+  "dataset": "pathbased",
+  "same": true,
+  "k_triv": 4,
+  "k_nontriv": 4,
+  "ari_nontriv": 0.0008494588840958533,
+  "nmi_nontriv": 0.019599007575371686
+ },
+ {
+  "dataset": "2d-4c-no9",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.5240605733010055,
+  "nmi_nontriv": 0.6738715071286832
+ },
+ {
+  "dataset": "2d-10c",
+  "same": true,
+  "k_triv": 7,
+  "k_nontriv": 7,
+  "ari_nontriv": 0.8091906362436311,
+  "nmi_nontriv": 0.9259837446107498
+ },
+ {
+  "dataset": "smile1",
+  "same": true,
+  "k_triv": 4,
+  "k_nontriv": 4,
+  "ari_nontriv": 1.0,
+  "nmi_nontriv": 1.0
+ },
+ {
+  "dataset": "3-spiral",
+  "same": true,
+  "k_triv": 3,
+  "k_nontriv": 3,
+  "ari_nontriv": 1.0,
+  "nmi_nontriv": 1.0
+ },
+ {
+  "dataset": "cluto-t4-8k",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.0001272054633983355,
+  "nmi_nontriv": 0.0009438301887248122
+ },
+ {
+  "dataset": "cluto-t5-8k",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": -5.173900475623435e-07,
+  "nmi_nontriv": 0.00024892574397994725
+ },
+ {
+  "dataset": "cluto-t7-10k",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 4.028894416934795e-05,
+  "nmi_nontriv": 0.0002501215005331049
+ },
+ {
+  "dataset": "cluto-t8-8k",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.00014000276249483652,
+  "nmi_nontriv": 0.0008213314818184438
+ },
+ {
+  "dataset": "iris",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.5681159420289855,
+  "nmi_nontriv": 0.7336804366512104
+ },
+ {
+  "dataset": "wine",
+  "same": false,
+  "k_triv": 178,
+  "k_nontriv": 3,
+  "ari_nontriv": -0.00381934509398756,
+  "nmi_nontriv": 0.0180424198691943
+ },
+ {
+  "dataset": "glass",
+  "same": true,
+  "k_triv": 3,
+  "k_nontriv": 3,
+  "ari_nontriv": 0.008206508724813745,
+  "nmi_nontriv": 0.03984914681675255
+ },
+ {
+  "dataset": "ecoli",
+  "same": true,
+  "k_triv": 3,
+  "k_nontriv": 3,
+  "ari_nontriv": 0.03805441187768192,
+  "nmi_nontriv": 0.118319107815951
+ },
+ {
+  "dataset": "zoo",
+  "same": true,
+  "k_triv": 9,
+  "k_nontriv": 9,
+  "ari_nontriv": 0.9342108894833474,
+  "nmi_nontriv": 0.9075733485456886
+ },
+ {
+  "dataset": "wdbc",
+  "same": false,
+  "k_triv": 569,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.0048283446965917305,
+  "nmi_nontriv": 0.010182219220269649
+ },
+ {
+  "dataset": "yeast",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.002979506538380728,
+  "nmi_nontriv": 0.020706894326869865
+ },
+ {
+  "dataset": "vowel",
+  "same": true,
+  "k_triv": 10,
+  "k_nontriv": 10,
+  "ari_nontriv": 0.00271063632725607,
+  "nmi_nontriv": 0.09063072669142547
+ },
+ {
+  "dataset": "segment",
+  "same": true,
+  "k_triv": 2,
+  "k_nontriv": 2,
+  "ari_nontriv": 0.0,
+  "nmi_nontriv": 0.0008646971664909922
+ },
+ {
+  "dataset": "letter",
+  "same": true,
+  "k_triv": 18668,
+  "k_nontriv": 18668,
+  "ari_nontriv": 0.0006490849196409598,
+  "nmi_nontriv": 0.4993471835220967
+ }
+]
